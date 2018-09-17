@@ -5,7 +5,7 @@ It may be used to introspect and control the state of the **systemd(1)** login m
 ## Command Options : 
 ## 1.loginctl  -l
 ## 2.loginctl  -s
-**Description :** 
+**Description:**
 -s,--signal=
 When used with **kill-session** or **kill-user** ,choose which signal to send to selected processes.Must be one of the well known signal specifiers,such as **SIGTURM**,**SIGINT** or **SIGSTOP**.IF omitted,defaults to **SIGTURM**.
 ## 3.loginctl  -n
