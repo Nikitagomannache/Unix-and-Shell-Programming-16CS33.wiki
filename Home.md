@@ -12,7 +12,7 @@ When used with **kill-session** or **kill-user** ,choose which signal to send to
 **Description:**
 -n,--lines=
 When used with **user-status** and **session-status**, controls the number of journal lines to show, counting from the most recent ones.Takes a positive integer argument.Defaults to 10.
-##4.loginctl -o
+## 4.loginctl -o
 **Description**
 -o,--output=
 When used with **user-status**
