@@ -4,13 +4,13 @@
 
 It may be used to introspect and control the state of the **systemd(1)** login manager **systemd-logind.service(8).**
 ## Command Options : 
-## 1.loginctl  -l
-## 2.loginctl  -s
+## 1.loginctl  -s
 **Description:**
 
 -s, --signal=
 
 When used with **kill-session** or **kill-user** ,choose which signal to send to selected processes.Must be one of the well known signal specifiers,such as **SIGTURM**,**SIGINT** or **SIGSTOP**.If omitted, defaults to **SIGTURM**.
+## 2.loginctl  -l
 ## 3.loginctl  -n
 **Description:**
 
