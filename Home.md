@@ -22,6 +22,6 @@ When used with **user-status** and **session-status**, controls the number of jo
 
 -o, --output=
 
-When used with **user-status**
+When used with **user-status** and **session-status**, controls the formating
 
 
