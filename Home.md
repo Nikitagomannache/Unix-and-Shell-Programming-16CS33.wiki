@@ -1,4 +1,4 @@
-# Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
+![]( 	h.png)# Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
 ## COMMAND : loginctl
 **Description:**
 
