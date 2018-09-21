@@ -22,7 +22,13 @@ When used with **user-status** and **session-status**, controls the number of jo
 
 -o, --output=
 
-When used with **user-status** and **session-status**, controls the formating
+When used with **user-status** and **session-status**, controls the formating of the journal entries that are shown. For the available choices, see **journalctl(1)**. Defaults to "short".
+## 5.loginctl -H
+**Description**
+
+-H, --host=
+
+Execute the operation remotely. Specify a hostname , or a username and hostname separated by "@", to connect to .The hostname may optionally be suffixed by container name, separated by ":",which connects directly to a specific container on the specified host. This will use SSH to talk to the remote machine manager instance. Container names may be 
 
 
 ![h](https://user-images.githubusercontent.com/43164739/45737193-c2e0b000-bc0a-11e8-87e9-c00009342674.png)
