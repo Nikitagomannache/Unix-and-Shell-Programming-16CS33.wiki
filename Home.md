@@ -2,21 +2,27 @@
 ## COMMAND : loginctl
 **Description:**
 
-It may be used to introspect and control the state of the **systemd(1)** login manager **systemd-logind.service(8).**
+It may be used to introspect and control the state of the **systemd(1)**  login manager **systemd-logind.service(8)** .
 ## Command Options : 
 ## 1.loginctl  -s
 **Description:**
 
 -s, --signal=
 
-When used with **kill-session** or **kill-user** ,choose which signal to send to selected processes.Must be one of the well known signal specifiers,such as **SIGTURM**,**SIGINT** or **SIGSTOP**.If omitted, defaults to **SIGTURM**.
+When used with **kill-session** or **kill-user** , choose which signal to send to selected processes. Must be one of the well known signal specifiers, such as **SIGTURM**, **SIGINT** or **SIGSTOP**. If omitted, defaults to **SIGTURM**.
 ## 2.loginctl  -l
+**Description**
+
+-l ,--full=
+
+Do not ellipsize process tree entries .
+
 ## 3.loginctl  -n
 **Description:**
 
 -n, --lines=
 
-When used with **user-status** and **session-status**, controls the number of journal lines to show, counting from the most recent ones.Takes a positive integer argument.Defaults to 10.
+When used with **user-status** and **session-status**, controls the number of journal lines to show, counting from the most recent ones. Takes a positive integer argument. Defaults to 10.
 ## 4.loginctl  -o
 **Description**
 
@@ -28,7 +34,7 @@ When used with **user-status** and **session-status**, controls the formating of
 
 -H, --host=
 
-Execute the operation remotely. Specify a hostname , or a username and hostname separated by "@", to connect to .The hostname may optionally be suffixed by container name, separated by ":",which connects directly to a specific container on the specified host. This will use SSH to talk to the remote machine manager instance. Container names may be 
+Execute the operation remotely. Specify a hostname , or a username and hostname separated by "@", to connect to .The hostname may optionally be suffixed by container name, separated by ":", which connects directly to a specific container on the specified host. This will use SSH to talk to the remote machine manager instance. Container names may be 
 
 
 ![h](https://user-images.githubusercontent.com/43164739/45737193-c2e0b000-bc0a-11e8-87e9-c00009342674.png)
