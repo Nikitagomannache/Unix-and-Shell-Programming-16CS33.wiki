@@ -21,6 +21,9 @@ When used with **kill-session** or **kill-user** , choose which signal to send t
 
 Do not ellipsize process tree entries .
 
+![ll](https://user-images.githubusercontent.com/43164739/45917580-df454c80-be97-11e8-8988-aa208caafc41.png)
+
+
 ## 3.loginctl  -n
 **Description:**
 
