@@ -39,6 +39,9 @@ When used with **user-status** and **session-status**, controls the number of jo
 -o, --output=
 
 When used with **user-status** and **session-status**, controls the formating of the journal entries that are shown. For the available choices, see **journalctl(1)**. Defaults to "short".
+
+![ou](https://user-images.githubusercontent.com/43164739/45917670-b5d8f080-be98-11e8-94ea-f2c52d06b2f0.png)
+
 ## 5.loginctl -H
 **Description**
 
