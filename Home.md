@@ -10,7 +10,11 @@ It may be used to introspect and control the state of the **systemd(1)**  login 
 -s, --signal=
 
 When used with **kill-session** or **kill-user** , choose which signal to send to selected processes. Must be one of the well known signal specifiers, such as **SIGTURM**, **SIGINT** or **SIGSTOP**. If omitted, defaults to **SIGTURM**.
+
+![s](https://user-images.githubusercontent.com/43164739/45917552-5a5a3300-be97-11e8-82fc-7cffa72f3418.png)
+
 ## 2.loginctl  -l
+
 **Description**
 
 -l ,--full=
