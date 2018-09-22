@@ -22,8 +22,8 @@ Execute the operation remotely. Specify a hostname , or a username and hostname 
 
 
 ![h](https://user-images.githubusercontent.com/43164739/45737193-c2e0b000-bc0a-11e8-87e9-c00009342674.png)
-
-The connection refused has two main reasons 
+The connection refused has two main reasons
+ 
 1.Nothing is listening on the IP: Port you are trying to connect to.
 
 2.The port is blocked by firewall.
