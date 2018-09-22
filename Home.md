@@ -13,16 +13,15 @@ When used with **kill-session** or **kill-user** , choose which signal to send t
 
 ![s](https://user-images.githubusercontent.com/43164739/45917552-5a5a3300-be97-11e8-82fc-7cffa72f3418.png)
 
-## 2.loginctl  -l
-
+## 2.loginctl -H
 **Description**
 
--l ,--full=
+-H, --host=
 
-Do not ellipsize process tree entries .
+Execute the operation remotely. Specify a hostname , or a username and hostname separated by "@", to connect to .The hostname may optionally be suffixed by container name, separated by ":", which connects directly to a specific container on the specified host. This will use SSH to talk to the remote machine manager instance. Container names may be 
 
-![ll](https://user-images.githubusercontent.com/43164739/45917580-df454c80-be97-11e8-8988-aa208caafc41.png)
 
+![h](https://user-images.githubusercontent.com/43164739/45737193-c2e0b000-bc0a-11e8-87e9-c00009342674.png)
 
 ## 3.loginctl  -n
 **Description:**
@@ -42,12 +41,14 @@ When used with **user-status** and **session-status**, controls the formating of
 
 ![ou](https://user-images.githubusercontent.com/43164739/45917670-b5d8f080-be98-11e8-94ea-f2c52d06b2f0.png)
 
-## 5.loginctl -H
+
+## 5.loginctl  -l
+
 **Description**
 
--H, --host=
+-l ,--full=
 
-Execute the operation remotely. Specify a hostname , or a username and hostname separated by "@", to connect to .The hostname may optionally be suffixed by container name, separated by ":", which connects directly to a specific container on the specified host. This will use SSH to talk to the remote machine manager instance. Container names may be 
+Do not ellipsize process tree entries .
 
+![ll](https://user-images.githubusercontent.com/43164739/45917580-df454c80-be97-11e8-8988-aa208caafc41.png)
 
-![h](https://user-images.githubusercontent.com/43164739/45737193-c2e0b000-bc0a-11e8-87e9-c00009342674.png)
