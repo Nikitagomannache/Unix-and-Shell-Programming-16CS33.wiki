@@ -30,6 +30,9 @@ Do not ellipsize process tree entries .
 -n, --lines=
 
 When used with **user-status** and **session-status**, controls the number of journal lines to show, counting from the most recent ones. Takes a positive integer argument. Defaults to 10.
+
+![n](https://user-images.githubusercontent.com/43164739/45917611-482cc480-be98-11e8-9277-aa85c4fb6078.png)
+
 ## 4.loginctl  -o
 **Description**
 
